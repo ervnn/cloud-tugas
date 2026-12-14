@@ -1,0 +1,14 @@
+node_modules
+dist
+.vercel
+# Config lokal / rahasia (template: .env.example)
+.env
+.env.*
+!.env.example
+
+# Data back-end
+backend/data/
+.DS_Store
+
+# Dokumen final berisi tanda tangan, jangan dipublikasikan
+dokumen/final/
